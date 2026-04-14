@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "build": "parcel build source/index.html --dist-dir dist"
+  },
+  "dependencies": {
+    "parcel": "^2.16.4"
+  }
+}
